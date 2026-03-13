@@ -1,0 +1,18 @@
+.main{
+
+    border-width: 0.5px;
+    border-color: black;
+    border-style: solid;
+    width: 300px;
+    padding: 5px;
+
+    .vote{
+
+        display: flex;
+        flex-direction: row;
+        align-items: center;
+        gap: 10px;
+
+    }
+
+}
